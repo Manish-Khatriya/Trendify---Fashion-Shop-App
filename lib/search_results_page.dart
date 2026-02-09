@@ -363,7 +363,9 @@ class _SearchResultsPageState extends State<SearchResultsPage> {
 
 // Category Tabs
 class _CategoryTabs extends StatefulWidget {
-  const _CategoryTabs({super.key});
+  //const _CategoryTabs({super.key});
+  const _CategoryTabs({Key? key}) : super(key: key);
+
 
   @override
   State<_CategoryTabs> createState() => _CategoryTabsState();
