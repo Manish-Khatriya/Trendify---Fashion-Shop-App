@@ -1,7 +1,7 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'search_results_page.dart';
-import 'notfound_page.dart'; // ✅ Added this import
+//import 'notfound_page.dart'; // ✅ Added this import
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
@@ -637,7 +637,9 @@ class _CategoryBox extends StatelessWidget {
 
 // 🟢 Category Tabs
 class _CategoryTabs extends StatefulWidget {
-  const _CategoryTabs({super.key});
+  //const _CategoryTabs({super.key});
+  const _CategoryTabs({Key? key}) : super(key: key);
+
 
   @override
   State<_CategoryTabs> createState() => _CategoryTabsState();
